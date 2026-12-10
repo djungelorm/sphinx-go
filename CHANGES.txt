@@ -1,0 +1,2 @@
+v0.1.0
+ * The go domain, with the package, type, func, method, const, var and field directives and their roles
